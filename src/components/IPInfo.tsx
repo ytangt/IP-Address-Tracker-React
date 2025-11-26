@@ -8,24 +8,26 @@ const IPInfo: React.FC<IPInfoProps> = ({ ipData }) => {
   const { ip, isp, location } = ipData;
 
   return (
-    <div className="d-flex justify-content-center">
-      <div className="row text-center bg-light rounded p-4 mb-4" id="ip-results">
+    <div className="d-flex justify-content-center"
+    >
+      <div className="row bg-light rounded p-4 mb-4 shadow w-75" 
+      id="ip-results">
         <div className="col-md-3 mb-3 info border-end">
-          <h5>IP Address</h5>
-          <p>{ip}</p>
+          <p className="text-muted">IP Address</p>
+          <h5>{ip}</h5>
         </div>
         <div className="col-md-3 mb-3 info border-end">
-          <h5>Location</h5>
-          <p>{location.city}, {location.region}</p>
-          <p>{location.postalCode}</p>
+          <p className="text-muted">Location</p>
+          <h5>{location.city}, {location.region}</h5>
+          <h5>{location.postalCode}</h5>
         </div>
         <div className="col-md-3 mb-3 info border-end">
-          <h5>Timezone</h5>
-          <p>UTC {location.timezone}</p>
+          <p className="text-muted">Timezone</p>
+          <h5>UTC {location.timezone}</h5>
         </div>
         <div className="col-md-3 mb-3 info">
-          <h5>ISP</h5>
-          <p>{isp}</p>
+          <p className="text-muted">ISP</p>
+          <h5>{isp}</h5>
         </div>
       </div>
     </div>

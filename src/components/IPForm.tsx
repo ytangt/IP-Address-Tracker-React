@@ -16,10 +16,11 @@ const IPForm: React.FC<IPFormProps> = ({ onSubmit }) => {
   };
 
   return (
-    <form className="input-group justify-content-center mb-3 px-5" onSubmit={handleSubmit}>
+    <form className="input-group mb-4 w-50 mx-auto" 
+    onSubmit={handleSubmit}>
       <input
         type="text"
-        className="form-control w-50"
+        className="form-control form-control-lg"
         placeholder="Search for any IP address or domain"
         value={inputValue}
         onChange={(e) => setInputValue(e.target.value)}

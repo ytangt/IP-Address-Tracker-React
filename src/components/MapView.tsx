@@ -32,7 +32,7 @@ const MapView: React.FC<MapViewProps> = ({ location }) => {
     leafletMap.setView([location.lat, location.lng], 13);
   }, [location]);
 
-  return <div id="map" style={{ height: "500px", width: "100%" }}></div>;
+  return <div id="map" style={{ height: "500px", width: "100%" ,position: "relative", zIndex: -1, marginTop: "-130px"}}></div>;
 };
 
 export default MapView;

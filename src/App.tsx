@@ -3,6 +3,7 @@ import IPForm from "./components/IPForm";
 import IPInfo from "./components/IPInfo";
 import MapView from "./components/MapView";
 import type { IPData } from "./types/types";
+import './App.css'
 
 const API_KEY = import.meta.env.VITE_GEOIPIFY_KEY;
 
@@ -48,7 +49,7 @@ function App() {
 
       <IPForm onSubmit={(val) => setQuery(val)} />
 
-      {error && <div className="alert alert-danger text-center">{error}</div>}
+      {error && <div className="alert alert-danger text-center w-50 mx-auto">{error}</div>}
       {loading && <div className="text-center my-5">Loading...</div>}
 
       {ipData && <IPInfo ipData={ipData} />}
